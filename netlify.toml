@@ -3,9 +3,9 @@
   publish = "public"
 
 [build.environment]
-  HUGO_VERSION = "0.167.0"
+  HUGO_VERSION = "0.168.0"
   NODE_VERSION = "24"
-  GO_VERSION = "1.27.1"
+  GO_VERSION = "1.27.3"
   HUGO_ENABLEGITINFO = "true"
   HUGO_ENV = "production"
   TZ = "Asia/Jakarta"
